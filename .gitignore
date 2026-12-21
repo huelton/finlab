@@ -1,0 +1,8 @@
+.env
+*.log
+target/
+__pycache__/
+.venv/
+node_modules/
+.next/
+dist/
